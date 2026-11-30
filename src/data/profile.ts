@@ -121,7 +121,7 @@ export const profile: Profile = {
   firstName: 'Akeyat',
   handle: '@Akeyateyo1',
   role: 'Pharmacist| Medical Virtual Assistant',
-  avatarSrc: '/avatar.svg',
+  avatarSrc: '/e1ba1d5f-50b9-4448-b65d-06673dc7303e.jpeg',
   verifiedLabel: 'Pharmacist',
   email: 'akeyateyo@gmail.com',
   location: 'Nigeria',
@@ -136,7 +136,7 @@ export const profile: Profile = {
   displayName: { line1: 'Medical Virtual', line2: 'Assistant.' },
   hero: {
     body: 'I support healthcare professionals and medical practices with patient communication, appointment scheduling, medical documentation and reliable administrative support',
-    portraitSrc: '/avatar.svg',
+    portraitSrc: '/e1ba1d5f-50b9-4448-b65d-06673dc7303e.jpeg,
     portraitAlt: 'Portrait of Akeyat Eyo',
   },
   socials: [
