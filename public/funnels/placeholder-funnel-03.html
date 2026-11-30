@@ -1,49 +1,167 @@
+<
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Placeholder Funnel 03</title><style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patient Follow-up and Care Coordination | Akeyat Eyo</title>
+<style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0B1F17;color:#ECFDF5;line-height:1.5}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0B1F2A;color:#ECF8FA;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
-.logo{font-weight:800;letter-spacing:-.02em;font-size:18px}
-.logo b{color:#4ADE80}
-.links{display:flex;gap:28px;font-size:14px;color:#86B59C}
-.btn{display:inline-block;background:#4ADE80;color:#0B1F17;font-weight:700;font-size:15px;padding:14px 26px;border-radius:999px}
-.btn--ghost{background:transparent;color:#ECFDF5;border:1px solid #86B59C66}
-.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4ADE80;margin-bottom:18px}
-h1{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.035em;font-weight:800;max-width:14ch}
-h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em;line-height:1.1;margin-bottom:14px}
-p.lede{font-size:18px;color:#86B59C;max-width:46ch;margin:22px 0 32px}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 80px}
-.shot{aspect-ratio:4/5;border-radius:24px;background:
-  repeating-linear-gradient(135deg,#12301F 0 14px,#0B1F17 14px 28px);
-  border:1px solid #86B59C33;display:grid;place-items:center;text-align:center;padding:24px;color:#86B59C;font-size:14px}
-.shot strong{display:block;color:#ECFDF5;font-size:16px;margin-bottom:6px}
-.row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:24px 0 80px}
-.card{background:#12301F;border:1px solid #86B59C22;border-radius:20px;padding:28px}
-.card .n{font-size:13px;font-weight:700;color:#4ADE80;margin-bottom:26px}
-.card h3{font-size:20px;margin-bottom:8px}
-.card p{color:#86B59C;font-size:15px}
-.band{background:#12301F;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;margin-bottom:80px}
-.quote{font-size:24px;line-height:1.35;max-width:40ch}
-.who{margin-top:16px;color:#86B59C;font-size:14px}
-.form{background:#12301F;border-radius:24px;padding:32px;display:grid;gap:12px}
-.field{height:48px;border-radius:12px;border:1px solid #86B59C44;padding:0 16px;display:flex;align-items:center;color:#86B59C;font-size:14px}
-footer{border-top:1px solid #86B59C33;padding:28px 0 40px;color:#86B59C;font-size:13px;display:flex;justify-content:space-between}
-@media (max-width:760px){.hero,.band{grid-template-columns:1fr}.row{grid-template-columns:1fr}.links{display:none}}
-</style></head>
-<body><div class="wrap">
-<nav><span class="logo">Placeholder<b>.</b></span>
-<span class="links"><a href="#">PLACEHOLDER</a><a href="#">PLACEHOLDER</a><a href="#">PLACEHOLDER</a></span>
-<a class="btn" href="#">PLACEHOLDER</a></nav>
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.03em}
+.logo b{color:#42D6C5}
+.links{display:flex;gap:26px;font-size:14px;color:#A4C3CC}
+.btn{display:inline-block;background:#42D6C5;color:#0B1F2A;font-weight:800;font-size:14px;padding:13px 23px;border-radius:9px}
+.btn--ghost{background:transparent;color:#ECF8FA;border:1px solid #A4C3CC66}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#42D6C5;margin-bottom:18px}
+h1{font-size:clamp(38px,5.5vw,66px);line-height:1.08;letter-spacing:-.04em;max-width:13ch}
+h2{font-size:clamp(27px,3vw,38px);line-height:1.15;margin-bottom:14px}
+.lede{font-size:17px;color:#A4C3CC;max-width:48ch;margin:22px 0 30px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;padding:65px 0 85px}
+.panel{background:#123342;border:1px solid #A4C3CC22;border-radius:22px;padding:28px}
+.panel h3{font-size:20px;margin-bottom:5px}
+.muted{color:#A4C3CC;font-size:13px}
+.task{display:flex;gap:13px;align-items:flex-start;background:#194252;border-radius:12px;padding:15px;margin-top:13px}
+.check{width:25px;height:25px;flex-shrink:0;border-radius:50%;background:#42D6C5;color:#0B1F2A;display:grid;place-items:center;font-weight:800;font-size:13px}
+.task strong{display:block;font-size:14px}
+.task small{display:block;color:#A4C3CC;font-size:12px;margin-top:3px}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:10px 0 80px}
+.card{background:#123342;border:1px solid #A4C3CC22;border-radius:18px;padding:27px}
+.number{font-size:13px;font-weight:800;color:#42D6C5;margin-bottom:20px}
+.card h3{font-size:19px;margin-bottom:9px}
+.card p{font-size:14px;color:#A4C3CC}
+.band{background:#123342;border-radius:24px;padding:48px;margin-bottom:75px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.band p{color:#A4C3CC}
+.notice{background:#0B1F2A;border:1px solid #A4C3CC33;border-radius:14px;padding:22px;font-size:14px;color:#A4C3CC}
+.notice strong{display:block;color:#ECF8FA;margin-bottom:8px}
+footer{border-top:1px solid #A4C3CC33;padding:25px 0 35px;color:#A4C3CC;font-size:13px;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:760px){
+.hero,.band{grid-template-columns:1fr}
+.row{grid-template-columns:1fr}
+.links{display:none}
+.hero{gap:30px;padding:45px 0 60px}
+.band{padding:28px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
 
-<section class="hero"><div>
-<span class="tag">PLACEHOLDER Funnel 03</span>
-<h1>Tell me what to put here.</h1>
-<p class="lede">PLACEHOLDER - swap this page for a funnel you built. One line on who it was for and what it does.</p>
-<a class="btn" href="#">PLACEHOLDER CTA</a> <a class="btn btn--ghost" href="#">Secondary</a>
-</div><div class="form"><strong>PLACEHOLDER FORM</strong>
-<div class="field">Name</div><div class="field">Email</div><div class="field">Phone</div><a class="btn" href="#">Submit</a></div></section><div class="row"><div class="card"><div class="n">01</div><h3>PLACEHOLDER</h3><p>Tell me what to put here - a benefit, a step, or a feature.</p></div><div class="card"><div class="n">02</div><h3>PLACEHOLDER</h3><p>Tell me what to put here - a benefit, a step, or a feature.</p></div><div class="card"><div class="n">03</div><h3>PLACEHOLDER</h3><p>Tell me what to put here - a benefit, a step, or a feature.</p></div></div>
-<footer><span>&copy; PLACEHOLDER Funnel 03</span><span>Replace this file: public/funnels/</span></footer>
-</div></body></html>
+<nav>
+<span class="logo">Akeyat Eyo<b>.</b></span>
+<span class="links">
+<a href="#services">Services</a>
+<a href="#workflow">Workflow</a>
+<a href="#demo">Demo</a>
+</span>
+<a class="btn" href="#workflow">Explore Workflow</a>
+</nav>
+
+<section class="hero">
+<div>
+<span class="tag">Sample Workflow 03 · Medical Virtual Assistance</span>
+<h1>Better follow-up. More organized care.</h1>
+<p class="lede">
+A sample patient follow-up and care coordination workflow demonstrating how a Medical Virtual Assistant can help healthcare teams organize follow-up tasks, maintain documentation and support communication after appointments.
+</p>
+<a class="btn" href="#workflow">Explore the Workflow</a>
+<a class="btn btn--ghost" href="#services">View Services</a>
+</div>
+
+<div class="panel">
+<h3>Patient Follow-up Checklist</h3>
+<p class="muted">Illustrative care coordination dashboard</p>
+
+<div class="task">
+<span class="check">✓</span>
+<div>
+<strong>Review appointment notes</strong>
+<small>Organize documentation for follow-up</small>
+</div>
+</div>
+
+<div class="task">
+<span class="check">✓</span>
+<div>
+<strong>Prepare follow-up communication</strong>
+<small>Draft an appropriate patient message</small>
+</div>
+</div>
+
+<div class="task">
+<span class="check">3</span>
+<div>
+<strong>Track pending follow-up tasks</strong>
+<small>Maintain an organized task list</small>
+</div>
+</div>
+
+<div class="task">
+<span class="check">4</span>
+<div>
+<strong>Update relevant records</strong>
+<small>Document completed administrative actions</small>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services" class="row">
+<div class="card">
+<div class="number">01 / COMMUNICATION</div>
+<h3>Patient Follow-up</h3>
+<p>Prepare follow-up messages, appointment reminders and communication templates based on instructions from the healthcare team.</p>
+</div>
+
+<div class="card">
+<div class="number">02 / ORGANIZATION</div>
+<h3>Care Coordination</h3>
+<p>Help organize follow-up schedules, pending tasks and communication between patients and healthcare professionals.</p>
+</div>
+
+<div class="card">
+<div class="number">03 / DOCUMENTATION</div>
+<h3>Record Management</h3>
+<p>Support accurate organization of clinical and administrative documentation within approved systems and workflows.</p>
+</div>
+</section>
+
+<section id="workflow" class="band">
+<div>
+<span class="tag">The Workflow</span>
+<h2>Keeping important follow-up tasks on track.</h2>
+<p>A structured follow-up process helps healthcare teams keep track of outstanding tasks and maintain clear communication with patients.</p>
+</div>
+
+<div class="notice">
+<strong>How the process works</strong>
+1. Review the follow-up instructions.<br>
+2. Identify pending patient-related tasks.<br>
+3. Prepare approved communication.<br>
+4. Update the relevant task tracker or record.<br>
+5. Escalate clinical concerns to the appropriate healthcare professional.
+</div>
+</section>
+
+<section id="demo" style="padding:0 0 75px">
+<span class="tag">Portfolio Demonstration</span>
+<h2>Organized support beyond the appointment.</h2>
+<p class="lede">This sample project demonstrates administrative and coordination support that can help healthcare professionals manage follow-up activities more efficiently.</p>
+
+<div class="notice">
+<strong>Privacy and demonstration notice</strong>
+This is a portfolio concept, not a live patient-care system. It does not contain real patient records, provide medical advice or collect or store patient information. Clinical decisions remain the responsibility of qualified healthcare professionals.
+</div>
+</section>
+
+<footer>
+<span>© 2026 Akeyat Eyo</span>
+<span>Medical Virtual Assistance · Sample Project 03</span>
+</footer>
+
+</div>
+</body>
+</html>
