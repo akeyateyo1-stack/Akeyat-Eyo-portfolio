@@ -1,19 +1,3 @@
-/**
- * The systems tree shown in the Projects "systems" pop-up (and as chips on
- * Home and in the Projects bento card).
- *
- * This file is the ONLY place node copy lives. AIStack.tsx and AIStackGrid.tsx
- * render whatever shape they find here, so swapping in content is a data edit
- * and never a JSX edit. Keep the exported names and types stable.
- *
- * Every value below is a PLACEHOLDER. Shape rules:
- * - The root is you. Its children are the categories (branches).
- * - A branch with `status` is itself a system; a branch without one is a
- *   group whose children are the systems.
- * - Status is what the thing actually does today: "Live" (in use by others),
- *   "Internal" (works, you use it), "Beta".
- * - Logo marks in AIStackGrid.tsx are keyed by the node `id` below.
- */
 
 import {
   Sparkle,
@@ -37,164 +21,143 @@ import { profile } from '@/data/profile'
 
 export type StackStatus = 'Live' | 'Internal' | 'Beta'
 
-/** A vendor mark, masked to a single ink colour so the row reads as one set
- *  rather than a rainbow of brand palettes. Only marks that already exist in
- *  public/icons are listed. */
 export type StackLogo = { src: string; name: string }
 
 export type StackNode = {
   id: string
   name: string
-  /** One plain sentence a non-technical client understands. */
   what: string
-  /** Real stack / model / where it runs. Rendered small and muted. */
   stack?: string
   status?: StackStatus
-  /** Phosphor glyph for the card's mark tile. Every node has one. */
   Icon: Icon
   logos?: StackLogo[]
   children?: StackNode[]
 }
 
-const ANTHROPIC: StackLogo = { src: '/icons/anthropic.svg', name: 'Anthropic' }
-const OPENAI: StackLogo = { src: '/icons/openai.svg', name: 'OpenAI' }
-const SLACK: StackLogo = { src: '/icons/slack.svg', name: 'Slack' }
-const NOUS: StackLogo = { src: '/icons/nousresearch.svg', name: 'Nous Research' }
+const WHAT = 'A tool for supporting organized, accurate and efficient virtual assistance.'
+const STACK = 'Professional productivity and healthcare support'
 
-const WHAT = 'PLACEHOLDER - tell me what to put here: one plain line on what this does.'
-const STACK = 'PLACEHOLDER - model, tools, where it runs'
-
-/** Single root: you. Branches are the categories. */
 export const aiStack: StackNode = {
   id: 'root',
   Icon: Sparkle,
   name: profile.name,
-  what: 'PLACEHOLDER - tell me what to put here: one line on the systems you build and run.',
-  stack: 'PLACEHOLDER - your brand',
+  what: 'I combine pharmacy knowledge, healthcare administration and digital productivity tools to support healthcare professionals and busy teams remotely.',
+  stack: 'Medical Virtual Assistance',
   children: [
     {
       id: 'project-a',
       Icon: Coffee,
-      logos: [ANTHROPIC],
-      name: 'Project A',
-      what: WHAT,
-      stack: STACK,
-      status: 'Live',
+      name: 'Microsoft Office',
+      what: 'Creating professional documents, organizing records, managing spreadsheets and preparing reports.',
+      stack: 'Microsoft Word, Excel, PowerPoint',
+      status: 'Internal',
     },
     {
       id: 'category-one',
       Icon: Robot,
-      name: 'Category One',
-      what: 'PLACEHOLDER - tell me what to put here: what the systems in this group have in common.',
+      name: 'Healthcare Administration',
+      what: 'Tools and workflows for organizing healthcare administrative tasks.',
       children: [
         {
           id: 'project-b',
           Icon: Article,
-          logos: [ANTHROPIC],
-          name: 'Project B',
-          what: WHAT,
-          stack: STACK,
+          name: 'Medical Documentation',
+          what: 'Preparing, organizing and formatting healthcare documents and clinical records.',
+          stack: 'Microsoft Word, Google Docs',
           status: 'Internal',
         },
         {
           id: 'project-c',
           Icon: FilmSlate,
-          logos: [OPENAI],
-          name: 'Project C',
-          what: WHAT,
-          stack: STACK,
+          name: 'Reports and Presentations',
+          what: 'Creating structured reports, educational materials and professional presentations.',
+          stack: 'PowerPoint, Canva',
           status: 'Internal',
         },
         {
           id: 'project-d',
           Icon: UsersThree,
-          logos: [ANTHROPIC],
-          name: 'Project D',
-          what: WHAT,
-          stack: STACK,
-          status: 'Internal',
+          name: 'Patient Coordination',
+          what: 'Supporting appointment coordination, patient communication and follow-up organization.',
+          stack: 'Calendar and communication tools',
+          status: 'Beta',
         },
       ],
     },
     {
       id: 'category-two',
       Icon: Database,
-      name: 'Category Two',
-      what: 'PLACEHOLDER - tell me what to put here: what the systems in this group have in common.',
+      name: 'Research and Information Management',
+      what: 'Tools for organizing information and supporting healthcare research.',
       children: [
         {
           id: 'project-e',
           Icon: SlackLogo,
-          logos: [ANTHROPIC, SLACK],
-          name: 'Project E',
-          what: WHAT,
-          stack: STACK,
-          status: 'Live',
+          name: 'Google Workspace',
+          what: 'Managing documents, spreadsheets, email and shared files.',
+          stack: 'Google Docs, Sheets, Drive',
+          status: 'Internal',
         },
         {
           id: 'project-f',
           Icon: MagnifyingGlass,
-          logos: [ANTHROPIC],
-          name: 'Project F',
-          what: WHAT,
-          stack: STACK,
-          status: 'Live',
+          name: 'Medical Research',
+          what: 'Finding and reviewing reliable medical information to support clinical learning and research.',
+          stack: 'PubMed, Google Scholar',
+          status: 'Internal',
         },
       ],
     },
     {
       id: 'category-three',
       Icon: ChatCircleDots,
-      name: 'Category Three',
-      what: 'PLACEHOLDER - tell me what to put here: what the systems in this group have in common.',
+      name: 'Communication and Remote Support',
+      what: 'Digital tools for professional communication and remote collaboration.',
       children: [
         {
           id: 'project-g',
           Icon: FlowArrow,
-          logos: [ANTHROPIC],
-          name: 'Project G',
-          what: WHAT,
-          stack: STACK,
-          status: 'Live',
+          name: 'Task Management',
+          what: 'Organizing daily responsibilities, tracking tasks and managing deadlines.',
+          stack: 'Digital task management tools',
+          status: 'Beta',
         },
         {
           id: 'project-h',
           Icon: PhoneCall,
-          logos: [ANTHROPIC],
-          name: 'Project H',
-          what: WHAT,
-          stack: STACK,
-          status: 'Beta',
+          name: 'Virtual Communication',
+          what: 'Supporting remote meetings, professional communication and coordination.',
+          stack: 'Zoom, Google Meet',
+          status: 'Internal',
         },
         {
           id: 'project-i',
           Icon: Browser,
-          logos: [ANTHROPIC],
-          name: 'Project I',
-          what: WHAT,
-          stack: STACK,
-          status: 'Live',
+          name: 'Email Management',
+          what: 'Organizing inboxes, drafting professional responses and tracking follow-ups.',
+          stack: 'Gmail, Outlook',
+          status: 'Internal',
         },
       ],
     },
     {
       id: 'project-j',
       Icon: Broadcast,
-      logos: [NOUS],
-      name: 'Project J',
-      what: WHAT,
-      stack: STACK,
-      status: 'Live',
+      name: 'AI-Assisted Productivity',
+      what: 'Using AI tools to support writing, research, brainstorming and administrative productivity, with human review.',
+      stack: 'AI productivity tools',
+      status: 'Beta',
       children: [
         {
           id: 'project-k',
           Icon: Timer,
-          name: 'Project K',
-          what: WHAT,
-          stack: STACK,
-          status: 'Live',
+          name: 'Scheduling and Time Management',
+          what: 'Organizing calendars, managing schedules and keeping track of deadlines.',
+          stack: 'Google Calendar, Microsoft Outlook',
+          status: 'Internal',
         },
       ],
     },
   ],
 }
+
