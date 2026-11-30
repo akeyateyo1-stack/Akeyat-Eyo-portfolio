@@ -1,4 +1,5 @@
 
+
 export type AppStat = { value: string; label: string }
 
 export type AppProject = {
@@ -20,8 +21,6 @@ const STATS: AppStat[] = [
   { value: '100%', label: 'Organized' },
   { value: 'VA', label: 'Support' },
 ]
-
-const DESC = 'A portfolio demonstration of healthcare virtual assistance skills, showcasing organized workflows, accurate documentation, confidentiality awareness, and efficient administrative support. This is a sample project, not a real client engagement.'
 
 export const mobileApps: MobileApp[] = [
   {
