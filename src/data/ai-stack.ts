@@ -34,9 +34,6 @@ export type StackNode = {
   children?: StackNode[]
 }
 
-const WHAT = 'A tool for supporting organized, accurate and efficient virtual assistance.'
-const STACK = 'Professional productivity and healthcare support'
-
 export const aiStack: StackNode = {
   id: 'root',
   Icon: Sparkle,
@@ -160,4 +157,3 @@ export const aiStack: StackNode = {
     },
   ],
 }
-
